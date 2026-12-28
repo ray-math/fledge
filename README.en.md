@@ -22,6 +22,16 @@ Extract the ZIP. This is an early, ad hoc-signed, unnotarized beta; macOS may re
 
 Keyboard and window controls require Accessibility permission; Input Monitoring or Downloads access may be needed. Automatic sorting is off by default. The file shelf is not backup storage. First-launch testing across devices remains outstanding.
 
-[Homebrew source formula](https://github.com/ray-math/homebrew-fledge) requires Xcode Command Line Tools.
+### Homebrew (source build)
+
+Requires Xcode Command Line Tools. No separate tap repository is needed.
+
+```sh
+brew tap ray-math/fledge https://github.com/ray-math/fledge.git
+brew install --build-from-source --skip-link \
+  --formula ray-math/fledge/fledge-source
+```
+
+If you previously added the old tap, untap it before tapping this explicit URL.
 
 [GPL-3.0-only](LICENSE) · [Corresponding source](https://github.com/ray-math/fledge/releases/download/v0.0.1/Fledge-0.0.1-matching-source.tar.gz) · [SHA-256 checksums](https://github.com/ray-math/fledge/releases/download/v0.0.1/SHA256SUMS.txt)

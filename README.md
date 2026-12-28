@@ -25,11 +25,12 @@ macOS 13 이상 · Apple Silicon / Intel · ZIP 806 KB
 Xcode Command Line Tools가 필요한 소스 빌드 방식입니다.
 
 ```sh
+brew tap ray-math/fledge https://github.com/ray-math/fledge.git
 brew install --build-from-source --skip-link \
   --formula ray-math/fledge/fledge-source
 ```
 
-[설치 안내](https://github.com/ray-math/homebrew-fledge)
+별도 Homebrew 저장소는 필요하지 않습니다. 기존 탭을 추가한 사용자는 기존 탭을 제거한 뒤 위의 주소를 지정해 다시 추가하세요.
 
 ## 참고
 
